@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Pokemon List</title>
+        <link rel="stlyesheet" href="style.css"> 
+    </head>
+
+  
+
+    <body>
+        <header class="Title"><h2>Pokemon List</h2></header>
+        <div class="box">
+                <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png" alt="bulbasaur">
+               <h2>Bulbasaur</h2>
+                <div class="content">
+                    <table>
+                        <tr>
+                            <th>Height:</th>
+                            <td>7 dm</td>
+                        </tr>
+                        <tr>
+                            <th>Weight:</th>
+                            <td>69 hg</td>
+                        </tr>
+                        <tr>
+                            <th>Types</th>
+                            <td>grass,poison</td>
+                        </tr>
+                    </table>
+                </div>
+            </div>
+    </body>
+
+    <style>
+        .Title{
+            color:yellow;
+            border-bottom: 1px solid #444;
+            padding: 15px 20px;
+            margin: 0 0 40px 0;
+        }
+       body{
+        background-color: black;
+        color:white
+       }
+       .box>h2{
+        font-size:32px;
+        margin-bottom: 30px;
+        letter-spacing: 1px;
+       }
+       .box{
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+       }
+       .box img{
+        width: 320px;
+        height: 320px;
+        object-fit:contain;
+        border-radius: 50%;
+        border: 1px solid #cca152;
+        background-color: black;
+        margin-bottom: 20px;
+       }
+       .content{
+        width:350px;
+        border: 1px solid white;
+        border-radius: 10px;
+        padding: 0 15px;
+        box-sizing: border-box;
+       }
+       table{
+        width:100%;
+        border-collapse: collapse;
+       }
+       tr{
+        border-bottom: 1px solid white;
+       }
+       tr:last-child{
+        border-bottom: none;
+       }
+       th{
+        text-align: left;
+        padding: 18px 5px;
+        color:white;
+        font-weight: bold;
+        font-size: 15px;
+       }
+       td{
+        text-align: right;
+        padding: 18px 5px;
+        color:#aaa;
+        font-size:15px;
+       }
+
+    </style>
+    
+</html>

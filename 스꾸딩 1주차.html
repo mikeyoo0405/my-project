@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pokemon List</title>
+    
+    <style>
+        /* 기본 배경 및 폰트 설정 */
+        body {
+            background-color: #000; /* 완전한 검은색 배경 */
+            color: #eee;            
+            font-family: Arial, sans-serif;
+            margin: 0;
+        }
+
+        /* 상단 제목 (Pokemon List) */
+        .Pokemon {
+            color: #f7d02c; /* 노란색 텍스트 */
+            border-bottom: 1px solid #444; /* 얇은 가로선 */
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+
+        .Pokemon h1 {
+            margin: 0;
+            font-size: 24px;
+        }
+
+        main {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            padding: 20px;
+            gap:20px;
+            column-gap: 20px;
+            max-width: 600px;
+            margin:0 auto;
+        }
+
+        /* 포켓몬 카드 전체 박스 */
+        .pokemon-card {
+            display: inline-block;
+            width: 100x; /* 카드 넓이 */
+            padding: 20px;
+            background-color: #0a0a0a; /* 카드 내부 배경색 */
+            border: 1px solid green; /* 어두운 회색 테두리 */
+            border-radius: 8px; /* 모서리 둥글게 */
+
+            text-decoration: none; /* 링크 밑줄 제거 */
+            text-align: left; /* 텍스트 왼쪽 정렬 */
+            box-sizing: border-box;
+            transition: border-color 0.2s; /* 마우스 오버 시 부드러운 전환 효과 */
+        }
+        .pokemon-card:hover {
+            border-color: #f7d02c; 
+        }
+        .image {
+            width: 80px;
+            height: auto;
+        }
+        .name {
+            color: white;
+            font-size: 28px;
+            font-weight: bold;
+            margin: 12px 0;
+        }
+        .content table {
+            border-spacing: 0; 
+            color: #999; 
+            font-size: 16px;
+        }
+        .content th {
+            text-align: left; 
+            font-weight: normal; 
+            padding-right: 5px; 
+            padding-bottom: 3px; 
+        }
+        .content td {
+            text-align: left;
+            padding-bottom: 3px;
+        }
+    </style>
+</head>
+
+<body>
+    <header class="Pokemon">
+        <h1>Pokemon List</h1>
+    </header>
+    
+    <main>
+        <a href="이상해씨.html" class="pokemon-card">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png" class="image" alt="Bulbasaur">
+            <h2 class="name">Bulbasaur</h2>
+            <div class="content">
+                <table>
+                    <tr>
+                        <th>height:</th>
+                        <td>7 dm</td>
+                    </tr>
+                    <tr>
+                        <th>weight:</th>
+                        <td>69 hg</td>
+                    </tr>
+                    <tr>
+                        <th>types:</th>
+                        <td>grass, poison</td>
+                    </tr>
+                </table>
+            </div>
+        </a>
+
+         <a href="이상해씨2.html" class="pokemon-card">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/2.png" class="image" alt="Ivysaur">
+            <h2 class="name">Ivysaur</h2>
+            <div class="content">
+                <table>
+                    <tr>
+                        <th>height:</th>
+                        <td>10 dm</td>
+                    </tr>
+                    <tr>
+                        <th>weight:</th>
+                        <td>130 hg</td>
+                    </tr>
+                    <tr>
+                        <th>types:</th>
+                        <td>grass, poison</td>
+                    </tr>
+                </table>
+            </div>
+        </a>
+
+         <a href="이상해씨3.html" class="pokemon-card">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/3.png" class="image" alt="Venusaur">
+            <h2 class="name">Venusaur</h2>
+            <div class="content">
+                <table>
+                     <tr>
+                        <th>height:</th>
+                        <td>20 dm</td>
+                    </tr>
+                    <tr>
+                        <th>weight:</th>
+                        <td>130 hg</td>
+                    </tr>
+                    <tr>
+                        <th>types:</th>
+                        <td>grass, poison</td>
+                    </tr>
+                </table>
+            </div>
+        </a>
+
+        <a href="파이리.html" class="pokemon-card">
+            <img src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png" class="image" alt="Charmander">
+            <h2 class="name">Charmander</h2>
+            <div class="content">
+                <table>
+                     <tr>
+                        <th>height:</th>
+                        <td>6 dm</td>
+                    </tr>
+                    <tr>
+                        <th>weight:</th>
+                        <td>85 hg</td>
+                    </tr>
+                    <tr>
+                        <th>types:</th>
+                        <td>fire</td>
+                    </tr>
+                </table>
+            </div>
+        </a>
+    </main>
+</body>
+</html>
